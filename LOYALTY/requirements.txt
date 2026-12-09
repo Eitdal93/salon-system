@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlmodel
+qrcode[pil]
+apscheduler
+httpx
+python-multipart
